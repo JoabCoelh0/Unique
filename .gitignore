@@ -1,0 +1,3 @@
+# Pastas geradas automaticamente — não precisam ir para o Git nem para o ZIP.
+node_modules
+dist
