@@ -33,24 +33,6 @@ npm run build
 Isso cria a pasta `dist/` com o site pronto para publicar
 (HTML, CSS e JS otimizados).
 
-## Como publicar
-
-### Netlify (grátis, recomendado para começar)
-
-1. Rode `npm run build`.
-2. Entre em [netlify.com](https://www.netlify.com) e arraste a pasta `dist/`
-   para a área de deploy — o site já fica no ar.
-3. Para usar um domínio próprio (ex.: `unique.vitalis.site`), adicione o
-   domínio em **Domain management** no Netlify e crie o registro CNAME
-   `unique` no painel de DNS do domínio (Hostinger).
-
-### Hostinger (com hospedagem ativa)
-
-1. Rode `npm run build`.
-2. Envie **o conteúdo** da pasta `dist/` para a pasta do domínio ou
-   subdomínio no Gerenciador de Arquivos do hPanel.
-3. O `index.html` da raiz da `dist/` é a página inicial.
-
 ## Estrutura do projeto
 
 ```
